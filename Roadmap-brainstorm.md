@@ -24,6 +24,11 @@ As explained in the issue, at scale (e.g., verifiable credentials over the Europ
 
 ![377825391-66e50295-92e5-4636-880d-addcc41ab090](https://github.com/user-attachments/assets/d4e36749-71a3-4fa1-abd1-8360c9aa6311)
 
+A good example of this requirement was surfaced in [2021](https://protect.oeg.fi.upm.es/solid-consent/):
+
+![Screenshot 2024-12-01 at 14 39 06](https://github.com/user-attachments/assets/2741de9e-8567-431d-b7f7-490b2f629aac)
+
+In the screenshot above, those areas highlit are referring to "instances of assets in a(-n actual individual's) policy", neither `oac:EmailAddress` nor `oac:HealthRecord` are instances, they are "types/categories/classes of assets" associated to an individual. 
 
 ### Constrain assignees by type when building an Offer
 
