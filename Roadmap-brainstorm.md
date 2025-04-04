@@ -62,7 +62,7 @@ For the party (or collection), it is slightly more complicated as it will depend
 				assignee.property
 				trackingParty.property
 				
-### Complex Logical constructs
+### Nested Logical constructs
 
 **Use case**: As a policy builder, I want to create more sophisticated refinements with composite logical operands.
 
