@@ -46,22 +46,11 @@ Where "Artificial Intelligence" and "Insurer" are instances part of this taxonom
 
 In a conglomerate that maps to a PartyCollection, there is no simple way to address generally any of the party's part of the conglomerate to be capable of "reusing" Offers that have refinements for the Assigner, which would become instantiated (e.g. PartyX) at the moment of the creation of an Agreement.
 
+
 ### Attribute-based Constraints for Asset and Party
 
-**Use case**: As a builder of policies, I want to be able to reference properties within an asset or party to use them as `odrl:LeftOperand`
+_Not considered a recommended improvement_
 
-The approach for asset (or collection) is quite straightforward with having a keyword such as `target` and using a syntax similar to that of an object-oriented language for referencing properties within a class:
-
-				target.property
-
-It is left to a validator and evaluator to assess if the property is part of the asset at the appropriate time.
-
-For the party (or collection), it is slightly more complicated as it will depend on the desired function's property to target, e.g.:
-
-				assigner.property
-				assignee.property
-				trackingParty.property
-				
 ### Nested Logical constructs
 
 **Use case**: As a policy builder, I want to create more sophisticated refinements with composite logical operands.
